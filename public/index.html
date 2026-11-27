@@ -29,7 +29,7 @@
                 <a class="nav-link" href="#">Link</a>
                 </li>
             </ul>
-                <button class="btn btn-custom px-4 py-1 me-5" type="submit" onclick="">Login</button>
+                <button class="btn btn-custom px-4 py-1 me-5" id="login-popup" type="submit" onclick="loginPopup()">Login</button>
             </div>
         </div>
     </nav>
@@ -53,6 +53,7 @@
                     <label for="expenseInput" class="form-label">Expense Location</label>
                     <input type="text" class="form-control" id="expenseInput" placeholder="Expense Location">
                 </div>
+                <button class="btn btn-custom px-4 py-1 mt-3" type="submit">Add Expense</button>
             </div>
             <div class="container-sm w-50 mt-5 p-5 border bg-light rounded">
                 <h4 class="text-center mb-4">Expense List for <span id="month"></span></h4>
